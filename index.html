@@ -175,7 +175,7 @@
   <header>
     <div class="mark">🦛 ✋ 🏒</div>
     <h1 id="page-title">سياسة الخصوصية</h1>
-    <p class="app-line">تطبيق تحدي &middot; com.cccc.tahadi</p>
+    <p class="app-line" id="app-line">تطبيق تحدي &middot; com.cccc.tahadi</p>
     <div class="lang-switch">
       <button type="button" id="btn-ar" class="active" onclick="setLang('ar')">العربية</button>
       <button type="button" id="btn-en" onclick="setLang('en')">English</button>
@@ -431,6 +431,7 @@
     document.getElementById('page-title').textContent = isAr ? 'سياسة الخصوصية' : 'Privacy Policy';
     document.getElementById('updated').textContent = isAr ? 'آخر تحديث: 30 نوفمبر 2026' : 'Last updated: November 30, 2026';
     document.getElementById('foot-updated').textContent = isAr ? 'آخر تحديث: 30 نوفمبر 2026' : 'Last updated: November 30, 2026';
+    document.getElementById('app-line').textContent = isAr ? 'تطبيق تحدي · com.cccc.tahadi' : 'Tahadi · com.cccc.tahadi';
     document.title = isAr ? 'سياسة الخصوصية — تطبيق تحدي' : 'Privacy Policy — Tahadi';
     try { localStorage.setItem('tahadi_lang', l); } catch (e) {}
   }
