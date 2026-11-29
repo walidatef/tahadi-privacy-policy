@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سياسة الخصوصية — تطبيق تحدي</title>
+<meta name="description" content="سياسة خصوصية تطبيق تحدي (Tahadi) — لعبة أندرويد للاعبين اتنين على نفس الموبايل. Privacy policy for the Tahadi Android game.">
+<meta name="theme-color" content="#FDF0E4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kufam:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FDF0E4;
+    --ink:#14121A;
+    --dark:#4A3F55;
+    --soft:#7B6E86;
+    --yellow:#FFE9A8;
+    --blue:#A9CFF3;
+    --red:#F7B3AC;
+    --card:#FFFFFF;
+    --link:#2F6FB5;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--dark);
+    font-family:'Kufam',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+    line-height:1.9;
+    font-size:17px;
+  }
+  .wrap{max-width:840px;margin:0 auto;padding:26px 18px 60px}
+
+  header{text-align:center;padding:14px 0 6px}
+  .mark{
+    display:inline-flex;align-items:center;gap:6px;
+    background:var(--yellow);
+    border:3px solid var(--ink);
+    border-radius:22px;
+    padding:6px 16px;
+    font-size:24px;
+    line-height:1.2;
+    box-shadow:4px 4px 0 var(--ink);
+  }
+  h1{
+    font-weight:900;
+    font-size:clamp(28px,7vw,42px);
+    line-height:1.35;
+    color:var(--ink);
+    margin:20px 0 6px;
+  }
+  .app-line{
+    margin:0;
+    font-weight:700;
+    font-size:16px;
+    color:var(--soft);
+    direction:ltr;
+  }
+  .updated{
+    display:inline-block;
+    margin:14px 0 0;
+    background:#fff;
+    border:3px solid var(--ink);
+    border-radius:999px;
+    padding:4px 16px;
+    font-size:14px;
+    font-weight:700;
+    color:var(--dark);
+  }
+  .lang-switch{display:flex;justify-content:center;gap:10px;margin:18px 0 6px}
+  .lang-switch button{
+    font-family:inherit;
+    font-size:15px;
+    font-weight:700;
+    color:var(--ink);
+    background:#fff;
+    border:3px solid var(--ink);
+    border-radius:999px;
+    padding:6px 22px;
+    cursor:pointer;
+    box-shadow:3px 3px 0 var(--ink);
+  }
+  .lang-switch button.active{background:var(--blue);box-shadow:1px 1px 0 var(--ink);transform:translate(2px,2px)}
+
+  .summary{
+    background:var(--yellow);
+    border:3px solid var(--ink);
+    border-radius:24px;
+    padding:18px 22px;
+    margin:26px 0 8px;
+    box-shadow:6px 6px 0 var(--ink);
+  }
+  .summary h2{margin:0 0 8px;font-size:19px;font-weight:900;color:var(--ink)}
+  .summary ul{margin:0;padding-inline-start:22px}
+  .summary li{margin:4px 0;font-weight:500}
+
+  section.card{
+    background:var(--card);
+    border:3px solid var(--ink);
+    border-radius:24px;
+    padding:20px 22px;
+    margin:20px 0;
+    box-shadow:5px 5px 0 rgba(20,18,26,.9);
+  }
+  section.card h2{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:0 0 12px;
+    font-size:20px;
+    font-weight:900;
+    color:var(--ink);
+    line-height:1.4;
+  }
+  .num{
+    flex:0 0 auto;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:34px;height:34px;
+    border:3px solid var(--ink);
+    border-radius:50%;
+    background:var(--yellow);
+    font-size:16px;
+    font-weight:900;
+  }
+  section.card:nth-of-type(3n+2) .num{background:var(--blue)}
+  section.card:nth-of-type(3n+3) .num{background:var(--red)}
+  section.card p{margin:0 0 10px}
+  section.card p:last-child{margin-bottom:0}
+  ul.plain{margin:0 0 10px;padding-inline-start:22px}
+  ul.plain li{margin:6px 0}
+  a{color:var(--link);text-decoration:underline;text-underline-offset:3px;word-break:break-word}
+  .mail{
+    display:inline-block;
+    direction:ltr;
+    background:#F3E7DA;
+    border:2px dashed var(--ink);
+    border-radius:12px;
+    padding:2px 12px;
+    font-weight:700;
+    color:var(--ink);
+    text-decoration:none;
+  }
+  .note{
+    background:#F7F2EC;
+    border-inline-start:6px solid var(--blue);
+    border-radius:12px;
+    padding:10px 14px;
+    font-size:15.5px;
+    margin:12px 0 0;
+  }
+  footer{
+    text-align:center;
+    color:var(--soft);
+    font-size:13.5px;
+    margin-top:34px;
+    line-height:1.8;
+  }
+  footer .dot{margin:0 8px}
+  [hidden]{display:none !important}
+  @media (max-width:420px){
+    body{font-size:16px}
+    .wrap{padding:18px 12px 44px}
+    section.card{padding:16px 16px;border-radius:20px}
+    .summary{padding:16px 16px;border-radius:20px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="mark">🦛 ✋ 🏒</div>
+    <h1 id="page-title">سياسة الخصوصية</h1>
+    <p class="app-line">تطبيق تحدي &middot; com.cccc.tahadi</p>
+    <div class="lang-switch">
+      <button type="button" id="btn-ar" class="active" onclick="setLang('ar')">العربية</button>
+      <button type="button" id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+    <div class="updated" id="updated">آخر تحديث: 30 نوفمبر 2026</div>
+  </header>
+
+  <!-- ================= ARABIC ================= -->
+  <main id="ar">
+
+    <div class="summary">
+      <h2>باختصار</h2>
+      <ul>
+        <li>مفيش تسجيل دخول ومفيش حساب، والتطبيق مش بيطلب اسمك ولا إيميلك ولا رقمك.</li>
+        <li>العملات وسلسلة الأيام محفوظة على موبايلك بس، ومش بتتبعت لأي مكان.</li>
+        <li>الإعلانات من Google AdMob، وبتُطلب بمعاملة خاصة بالأطفال وبدون إعلانات مخصصة. ولما الإعلانات تكون متوقفة، مفيش أي طلب إعلاني.</li>
+        <li>مفيش بيع أو تأجير لأي بيانات لأي جهة.</li>
+      </ul>
+    </div>
+
+    <section class="card">
+      <h2><span class="num">1</span> عن التطبيق</h2>
+      <p>«تحدي» لعبة أندرويد فيها تلات ألعاب للاعبين اتنين على نفس الموبايل: فرس النهر، إيد في إيد، والهوكي. التطبيق من تطوير Walid Atef، واسم الحزمة على Google Play هو <span dir="ltr">com.cccc.tahadi</span>.</p>
+      <p>اللعب نفسه مالوش علاقة بالإنترنت: التطبيق بيشتغل من غير اتصال، ومحتاج الإنترنت بس عشان الإعلانات (لو مفعّلة) وتحديث إعدادات التطبيق.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">2</span> البيانات اللي مش بنجمعها</h2>
+      <p>التطبيق مش بيطلب ومش بيجمع:</p>
+      <ul class="plain">
+        <li>الاسم أو البريد الإلكتروني أو رقم الهاتف.</li>
+        <li>جهات الاتصال أو الرسائل أو الصور أو الملفات.</li>
+        <li>الموقع الجغرافي الدقيق، أو الكاميرا، أو الميكروفون.</li>
+        <li>أي بيانات شخصية بتعرّف بهويتك.</li>
+      </ul>
+      <p>مفيش تسجيل دخول ولا حساب مستخدم، ومفيش بيع أو تأجير لأي بيانات لأي جهة.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">3</span> بيانات محفوظة على جهازك فقط</h2>
+      <p>التطبيق بيحفظ على الموبايل حاجتين بس: عدد العملات وسلسلة الأيام، واللغة اللي اخترتها.</p>
+      <ul class="plain">
+        <li>بتتحفظ جوه مساحة التطبيق على الجهاز، ومحمية بتوقيع رقمي مفتاحه في Android Keystore.</li>
+        <li>مش بتتبعت لأي سيرفر، وإحنا مش بنقدر نشوفها.</li>
+        <li>بتتمسح نهائيًا لما تحذف التطبيق أو تمسح بياناته من إعدادات أندرويد.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">4</span> الإعلانات (Google AdMob)</h2>
+      <p>الإعلانات بتظهر بس لما تكون خاصية الإعلانات والعملات مفعّلة في التطبيق: بانر في الشاشة الرئيسية، وفيديو مكافأة اختياري بتختاره بنفسك مقابل عملات. ولما تكون متوقفة، التطبيق مش بيبعت أي طلب إعلاني.</p>
+      <p>التطبيق مناسب لكل الأعمار بما فيهم الأطفال، عشان كده:</p>
+      <ul class="plain">
+        <li>بيُطلب الإعلان بمعاملة خاصة بالأطفال (AgeRestrictedTreatment.CHILD) وبأقصى تصنيف محتوى G.</li>
+        <li>مفيش إعلانات مخصصة.</li>
+        <li>صلاحية <span dir="ltr">AD_ID</span> محذوفة من التطبيق، فالتطبيق مش بيوصل لمعرّف الإعلانات على جهازك ومش بيستخدمه.</li>
+      </ul>
+      <p>ورغم كده، مكتبة Google Mobile Ads SDK بتجمع وتشارك أنواع من البيانات بشكل تلقائي عشان تعرض الإعلانات وتمنع الغش:</p>
+      <ul class="plain">
+        <li>عنوان IP، وممكن يُستخدم لتقدير الموقع التقريبي للجهاز.</li>
+        <li>تفاعلك مع التطبيق، زي فتح التطبيق والضغطات ومشاهدة الفيديو.</li>
+        <li>معلومات تشخيصية عن أداء التطبيق، زي سجلات الأعطال ووقت التشغيل.</li>
+        <li>معرّفات الجهاز/التطبيق، زي app set ID.</li>
+      </ul>
+      <p>البيانات دي مشفّرة أثناء النقل (TLS)، ومعالجتها عند جوجل بتحكمها سياسة خصوصية جوجل:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+        وطريقة استخدام بيانات الشركاء:
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">5</span> Firebase Remote Config</h2>
+      <p>التطبيق بيقرأ من Firebase إعداد واحد بس: هل الإعلانات والعملات مفعّلة ولا لأ.</p>
+      <ul class="plain">
+        <li>عشان تقدّم الإعداد ده، Firebase بتنشئ معرّف تثبيت (Firebase installation ID) وبتستقبل معلومات تقنية أساسية زي إصدار التطبيق ونوع الجهاز ونظام التشغيل واللغة والمنطقة الزمنية.</li>
+        <li>التطبيق مش بيستخدم Firebase Analytics ولا أي أداة إحصاءات، ومش بيسجّل إيه اللي بتلعبه ولا كم مرة.</li>
+        <li>Firebase بتحتفظ بمعرّف التثبيت لحد ما يُطلب حذفه، والبيانات بتتشال خلال 180 يوم من الطلب.</li>
+      </ul>
+      <p class="note">مشروع Firebase المستخدم: <span dir="ltr">tahadi-118d2</span>. تفاصيل أكتر في
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">سياسة خصوصية Firebase</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">6</span> الأطراف الثالثة</h2>
+      <p>الجهة الخارجية الوحيدة اللي بتتعامل مع بيانات تقنية هي Google (خدمات AdMob و Firebase). مفيش أي طرف تالت تاني، ومفيش بيع أو مشاركة للبيانات مع أي جهة.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">7</span> المشاركة والروابط</h2>
+      <p>زر المشاركة في التطبيق بيفتح نافذة المشاركة بتاعة أندرويد، والتطبيق نفسه مش بيبعت حاجة. أزرار «تواصل معنا» و«سياسة الخصوصية» بتفتح صفحات في المتصفح.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">8</span> الأطفال</h2>
+      <p>التطبيق مناسب لكل الأعمار ومصمم ليتوافق مع سياسة العائلات في Google Play: مفيش جمع لأي بيانات شخصية من الأطفال، والإعلانات بتُطلب بمعاملة خاصة بالأطفال وبأقصى تصنيف محتوى G وبدون تخصيص.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">9</span> الأمان</h2>
+      <p>إحنا مش بنخزّن أي بيانات على سيرفراتنا. البيانات المحلية محمية بتوقيع رقمي مفتاحه في Android Keystore، وأي تعديل يدوي على الملف بيلغي صلاحيته.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">10</span> حقوقك</h2>
+      <p>مفيش حساب عندنا عشان تحذفه. عشان تمسح البيانات المحلية: احذف التطبيق أو امسح بياناته من إعدادات أندرويد. ولأي سؤال عن بياناتك، راسلنا.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">11</span> تحديثات السياسة</h2>
+      <p>ممكن نحدّث الصفحة لو طريقة عمل التطبيق اتغيرت، وتاريخ آخر تحديث بيظهر فوق.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">12</span> التواصل</h2>
+      <p>لأي سؤال أو طلب بخصوص الخصوصية: <a class="mail" href="mailto:4czall@gmail.com">4czall@gmail.com</a></p>
+    </section>
+
+  </main>
+
+  <!-- ================= ENGLISH ================= -->
+  <main id="en" hidden>
+
+    <div class="summary">
+      <h2>In short</h2>
+      <ul>
+        <li>No sign-in and no account. The app never asks for your name, email or phone number.</li>
+        <li>Coins and streak are saved on your phone only, and are never sent anywhere.</li>
+        <li>Ads come from Google AdMob and are requested with child-directed treatment, without personalized ads. While ads are switched off, the app makes no ad request at all.</li>
+        <li>No data is sold or rented to anyone.</li>
+      </ul>
+    </div>
+
+    <section class="card">
+      <h2><span class="num">1</span> About the app</h2>
+      <p>Tahadi (تحدي) is an Android game with three games for two players on the same phone: Hippos, Hands, and Hockey. It is developed by Walid Atef and published on Google Play under the package name <span dir="ltr">com.cccc.tahadi</span>.</p>
+      <p>Play itself needs no internet: the game works offline. The internet is used only for ads (when they are switched on) and for fetching the app's settings.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">2</span> What we do not collect</h2>
+      <p>The app does not ask for and does not collect:</p>
+      <ul class="plain">
+        <li>Your name, email address or phone number.</li>
+        <li>Contacts, messages, photos or files.</li>
+        <li>Precise location, camera or microphone.</li>
+        <li>Any personal data that identifies you.</li>
+      </ul>
+      <p>There is no sign-in and no user account, and no data is sold or rented to anyone.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">3</span> Data kept on your device only</h2>
+      <p>The app stores two things on your phone: your coin balance and daily streak, and the language you picked.</p>
+      <ul class="plain">
+        <li>They are kept inside the app's own storage, protected by a digital signature whose key lives in the Android Keystore.</li>
+        <li>They are never sent to any server, and we cannot see them.</li>
+        <li>They are deleted when you uninstall the app or clear its data in Android settings.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">4</span> Ads (Google AdMob)</h2>
+      <p>Ads appear only while the ads and coins feature is switched on in the app: a banner on the main screen, and an optional rewarded video that you choose to watch for coins. While it is switched off, the app sends no ad request.</p>
+      <p>The app is made for all ages, children included, so:</p>
+      <ul class="plain">
+        <li>Ads are requested with child-directed treatment (AgeRestrictedTreatment.CHILD) and a maximum content rating of G.</li>
+        <li>There are no personalized ads.</li>
+        <li>The <span dir="ltr">AD_ID</span> permission is removed from the app, so the app cannot access or use your device's advertising ID.</li>
+      </ul>
+      <p>Even so, the Google Mobile Ads SDK collects and shares some data automatically in order to serve ads and prevent fraud:</p>
+      <ul class="plain">
+        <li>IP address, which may be used to estimate the device's general location.</li>
+        <li>Your interactions with the app, such as app launches, taps and video views.</li>
+        <li>Diagnostic information about app performance, such as crash logs and launch time.</li>
+        <li>Device and app identifiers, such as the app set ID.</li>
+      </ul>
+      <p>This data is encrypted in transit (TLS). Google's handling of it is described in Google's privacy policy:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>,
+        and how partner data is used:
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">5</span> Firebase Remote Config</h2>
+      <p>The app reads one setting from Firebase: whether the ads and coins feature is on or off.</p>
+      <ul class="plain">
+        <li>To deliver that setting, Firebase creates a Firebase installation ID and receives basic technical information such as the app version, device type, operating system, language and time zone.</li>
+        <li>The app does not use Firebase Analytics or any analytics tool, and does not record what you play or how often.</li>
+        <li>Firebase keeps the installation ID until deletion is requested, after which the data is removed within 180 days.</li>
+      </ul>
+      <p class="note">Firebase project used: <span dir="ltr">tahadi-118d2</span>. More in
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase's privacy documentation</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">6</span> Third parties</h2>
+      <p>The only outside party that handles technical data is Google (AdMob and Firebase). There is no other third party, and no data is sold or shared with anyone.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">7</span> Sharing and links</h2>
+      <p>The share button opens Android's share sheet; the app itself sends nothing. The "Contact us" and "Privacy policy" buttons open pages in your browser.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">8</span> Children</h2>
+      <p>The app is suitable for all ages and designed to follow Google Play's Families policy: no personal data is collected from children, and ads are requested with child-directed treatment, a maximum G content rating, and no personalization.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">9</span> Security</h2>
+      <p>We store no data on our servers. Local data is protected by a digital signature whose key is held in the Android Keystore, and editing the saved file by hand invalidates it.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">10</span> Your choices</h2>
+      <p>There is no account with us to delete. To remove local data, uninstall the app or clear its data in Android settings. For any question about your data, email us.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">11</span> Changes to this policy</h2>
+      <p>We may update this page if the app's behavior changes. The date of the last update is shown at the top.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">12</span> Contact</h2>
+      <p>For any privacy question or request: <a class="mail" href="mailto:4czall@gmail.com">4czall@gmail.com</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>تحدي · Tahadi</span><span class="dot">•</span><span dir="ltr">com.cccc.tahadi</span>
+    <br>
+    <span id="foot-updated">آخر تحديث: 30 نوفمبر 2026</span>
+  </footer>
+
+</div>
+
+<script>
+  function setLang(l){
+    var ar = document.getElementById('ar');
+    var en = document.getElementById('en');
+    var isAr = (l === 'ar');
+    ar.hidden = !isAr;
+    en.hidden = isAr;
+    document.documentElement.lang = isAr ? 'ar' : 'en';
+    document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+    document.getElementById('btn-ar').classList.toggle('active', isAr);
+    document.getElementById('btn-en').classList.toggle('active', !isAr);
+    document.getElementById('page-title').textContent = isAr ? 'سياسة الخصوصية' : 'Privacy Policy';
+    document.getElementById('updated').textContent = isAr ? 'آخر تحديث: 30 نوفمبر 2026' : 'Last updated: November 30, 2026';
+    document.getElementById('foot-updated').textContent = isAr ? 'آخر تحديث: 30 نوفمبر 2026' : 'Last updated: November 30, 2026';
+    document.title = isAr ? 'سياسة الخصوصية — تطبيق تحدي' : 'Privacy Policy — Tahadi';
+    try { localStorage.setItem('tahadi_lang', l); } catch (e) {}
+  }
+  (function(){
+    var saved = null;
+    try { saved = localStorage.getItem('tahadi_lang'); } catch (e) {}
+    if (saved === 'ar' || saved === 'en') { setLang(saved); return; }
+    var nav = (navigator.language || navigator.userLanguage || '').toLowerCase();
+    setLang(nav.indexOf('ar') === 0 ? 'ar' : 'en');
+  })();
+</script>
+</body>
+</html>
