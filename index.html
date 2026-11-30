@@ -190,28 +190,30 @@
       <h2>باختصار</h2>
       <ul>
         <li>مفيش تسجيل دخول ومفيش حساب، والتطبيق مش بيطلب اسمك ولا إيميلك ولا رقمك.</li>
-        <li>العملات وسلسلة الأيام محفوظة على موبايلك بس، ومش بتتبعت لأي مكان.</li>
-        <li>الإعلانات من Google AdMob، وبتُطلب بمعاملة خاصة بالأطفال وبدون إعلانات مخصصة. ولما الإعلانات تكون متوقفة، مفيش أي طلب إعلاني.</li>
-        <li>مفيش بيع أو تأجير لأي بيانات لأي جهة.</li>
+        <li>العملات وسلسلة الأيام واللغة محفوظة على موبايلك بس، ومش بتتبعت لأي مكان.</li>
+        <li>كل ما تفتح التطبيق وفيه إنترنت، بيسأل Google Firebase عن إعداد واحد: الإعلانات والعملات شغالة ولا لأ. ده حتى لو الإعلانات متوقفة. وده بيعمل معرّف تثبيت وبيبعت معلومات تقنية أساسية (القسم 5).</li>
+        <li>لما الإعلانات تتفعّل، Google AdMob بتجمع وبتشارك بيانات تقنية عشان تعرض الإعلانات وتمنع الغش وللتحليلات (القسم 4). الإعلانات بتُطلب بمعاملة خاصة بالأطفال وبدون إعلانات مخصصة.</li>
+        <li>مفيش بيع أو تأجير لأي بيانات. البيانات التقنية بتتشارك مع Google (AdMob و Firebase) وشركاء الإعلانات بالشكل الموضح تحت، ومش مع أي جهة تانية.</li>
+        <li>التطبيق موجّه لمستخدمين 13 سنة فأكتر.</li>
       </ul>
     </div>
 
     <section class="card">
       <h2><span class="num">1</span> عن التطبيق</h2>
       <p>«تحدي» لعبة أندرويد فيها تلات ألعاب للاعبين اتنين على نفس الموبايل: فرس النهر، إيد في إيد، والهوكي. اللعبة من تطوير <a href="https://walidatef.github.io/4c-apps/" target="_blank" rel="noopener">4C APPS</a>، واسم الحزمة على Google Play هو <span dir="ltr">com.cccc.tahadi</span>.</p>
-      <p>اللعب نفسه مالوش علاقة بالإنترنت: التطبيق بيشتغل من غير اتصال، ومحتاج الإنترنت بس عشان الإعلانات (لو مفعّلة) وتحديث إعدادات التطبيق.</p>
+      <p>اللعب نفسه بيشتغل من غير إنترنت. الإنترنت بيتستخدم في حاجتين بس: قراءة إعدادات التطبيق من Firebase (كل ما تفتح التطبيق)، والإعلانات (لما تكون مفعّلة).</p>
     </section>
 
     <section class="card">
       <h2><span class="num">2</span> البيانات اللي مش بنجمعها</h2>
-      <p>التطبيق مش بيطلب ومش بيجمع:</p>
+      <p>إحنا مش بنطلب ومش بنجمع بنفسنا:</p>
       <ul class="plain">
         <li>الاسم أو البريد الإلكتروني أو رقم الهاتف.</li>
         <li>جهات الاتصال أو الرسائل أو الصور أو الملفات.</li>
         <li>الموقع الجغرافي الدقيق، أو الكاميرا، أو الميكروفون.</li>
         <li>أي بيانات شخصية بتعرّف بهويتك.</li>
       </ul>
-      <p>مفيش تسجيل دخول ولا حساب مستخدم، ومفيش بيع أو تأجير لأي بيانات لأي جهة.</p>
+      <p>مفيش تسجيل دخول ولا حساب مستخدم، وإحنا مش بنخزّن بيانات على سيرفراتنا. البيانات التقنية اللي بتتجمع تلقائيًا بواسطة مكتبات Google موضحة في القسمين 4 و5.</p>
     </section>
 
     <section class="card">
@@ -226,60 +228,58 @@
 
     <section class="card">
       <h2><span class="num">4</span> الإعلانات (Google AdMob)</h2>
-      <p>الإعلانات بتظهر بس لما تكون خاصية الإعلانات والعملات مفعّلة في التطبيق: بانر في الشاشة الرئيسية، وفيديو مكافأة اختياري بتختاره بنفسك مقابل عملات. ولما تكون متوقفة، التطبيق مش بيبعت أي طلب إعلاني.</p>
-      <p>التطبيق مناسب لكل الأعمار بما فيهم الأطفال، عشان كده:</p>
+      <p>الإعلانات بتظهر بس لما تكون خاصية الإعلانات والعملات مفعّلة: بانر في الشاشة الرئيسية، وفيديو مكافأة اختياري بتختاره بنفسك مقابل عملات. الخاصية دي بتتحكم فيها إحنا من إعداد في Firebase، وهي متوقفة افتراضيًا. ولما تكون متوقفة، التطبيق مش بيطلب أي إعلان ومش بيشغّل مكتبة الإعلانات.</p>
+      <p>ولما تتفعّل، الإعلانات بتتعامل كده:</p>
       <ul class="plain">
-        <li>بيُطلب الإعلان بمعاملة خاصة بالأطفال (AgeRestrictedTreatment.CHILD) وبأقصى تصنيف محتوى G.</li>
+        <li>بتُطلب بمعاملة خاصة بالأطفال (AgeRestrictedTreatment.CHILD) وبأقصى تصنيف محتوى G.</li>
         <li>مفيش إعلانات مخصصة.</li>
-        <li>صلاحية <span dir="ltr">AD_ID</span> محذوفة من التطبيق، فالتطبيق مش بيوصل لمعرّف الإعلانات على جهازك ومش بيستخدمه.</li>
       </ul>
-      <p>ورغم كده، مكتبة Google Mobile Ads SDK بتجمع وتشارك أنواع من البيانات بشكل تلقائي عشان تعرض الإعلانات وتمنع الغش:</p>
+      <p>مكتبة Google Mobile Ads SDK بتجمع وبتشارك أنواع من البيانات تلقائيًا، لأغراض الإعلانات والتحليلات ومنع الغش:</p>
       <ul class="plain">
         <li>عنوان IP، وممكن يُستخدم لتقدير الموقع التقريبي للجهاز.</li>
         <li>تفاعلك مع التطبيق، زي فتح التطبيق والضغطات ومشاهدة الفيديو.</li>
         <li>معلومات تشخيصية عن أداء التطبيق، زي سجلات الأعطال ووقت التشغيل.</li>
         <li>معرّفات الجهاز/التطبيق، زي app set ID.</li>
       </ul>
-      <p>البيانات دي مشفّرة أثناء النقل (TLS)، ومعالجتها عند جوجل بتحكمها
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية جوجل</a>،
-        وطريقة استخدام بيانات الشركاء موضحة في
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">صفحة بيانات الشركاء</a>.
-      </p>
+      <p>البيانات دي بتتشارك مع Google ومع شركاء الإعلانات حسب سياسة Google، ومشفّرة أثناء النقل (TLS). معالجتها عند Google بتحكمها <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية Google</a>، وطريقة استخدام بيانات الشركاء موضحة في <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">صفحة بيانات الشركاء</a>.</p>
     </section>
 
     <section class="card">
       <h2><span class="num">5</span> Firebase Remote Config</h2>
       <p>التطبيق بيقرأ من Firebase إعداد واحد بس: هل الإعلانات والعملات مفعّلة ولا لأ.</p>
       <ul class="plain">
-        <li>عشان تقدّم الإعداد ده، Firebase بتنشئ معرّف تثبيت (Firebase installation ID) وبتستقبل معلومات تقنية أساسية زي إصدار التطبيق ونوع الجهاز ونظام التشغيل واللغة والمنطقة الزمنية.</li>
-        <li>التطبيق مش بيستخدم Firebase Analytics ولا أي أداة إحصاءات، ومش بيسجّل إيه اللي بتلعبه ولا كم مرة.</li>
+        <li>ده بيحصل كل ما تفتح التطبيق وفيه إنترنت، حتى لو الإعلانات متوقفة (الطلب بيتكرر مرة في الساعة كحد أقصى).</li>
+        <li>عشان تقدّم الإعداد ده، Firebase بتنشئ معرّف تثبيت (Firebase installation ID) خاص بالنسخة المثبتة من التطبيق على جهازك، وبتستقبل معلومات تقنية أساسية: كود الدولة واللغة والمنطقة الزمنية، وإصدار أندرويد، ومعرّف تطبيق Firebase واسم الحزمة، وإصدار مكتبة Firebase، وبيانات أساسية عن الجهاز (الطراز والشركة المصنعة).</li>
+        <li>الغرض: اختيار قيمة الإعداد المناسبة وتشغيل خدمات Firebase وتحسينها.</li>
+        <li>التطبيق مش بيستخدم Firebase Analytics ولا أي أداة إحصاءات أو تقارير أعطال، ومش بيسجّل إيه اللي بتلعبه ولا كم مرة.</li>
         <li>Firebase بتحتفظ بمعرّف التثبيت لحد ما يُطلب حذفه، والبيانات بتتشال خلال 180 يوم من الطلب.</li>
       </ul>
     </section>
 
     <section class="card">
       <h2><span class="num">6</span> الأطراف الثالثة</h2>
-      <p>الجهة الخارجية الوحيدة اللي بتتعامل مع بيانات تقنية هي Google (خدمات AdMob و Firebase). مفيش أي طرف تالت تاني، ومفيش بيع أو مشاركة للبيانات مع أي جهة.</p>
+      <p>الجهة الخارجية اللي بتتعامل مع بيانات تقنية من التطبيق هي Google (خدمة Firebase دايمًا، وخدمة AdMob وشركاء الإعلانات لما الإعلانات تتفعّل). مفيش بيع أو تأجير لأي بيانات، ومفيش مشاركة مع أي جهة تانية غير الموضح في القسمين 4 و5.</p>
     </section>
 
     <section class="card">
       <h2><span class="num">7</span> المشاركة والروابط</h2>
-      <p>زر المشاركة في التطبيق بيفتح نافذة المشاركة بتاعة أندرويد، والتطبيق نفسه مش بيبعت حاجة. زر «تواصل معنا» بيفتح تليجرام (في تطبيق تليجرام لو موجود، وإلا في المتصفح)، وزر «سياسة الخصوصية» بيفتح صفحة في المتصفح.</p>
+      <p>زر المشاركة في التطبيق بيفتح نافذة المشاركة بتاعة أندرويد، والتطبيق نفسه مش بيبعت حاجة. زر «تواصل معنا» بيفتح تليجرام (في تطبيق تليجرام لو موجود، وإلا في المتصفح)، وأي رسالة تبعتها هناك بتخضع لسياسة خصوصية تليجرام. زر «سياسة الخصوصية» بيفتح صفحة في المتصفح.</p>
+      <p>زر التقييم بيفتح صفحة اللعبة في Google Play.</p>
     </section>
 
     <section class="card">
-      <h2><span class="num">8</span> الأطفال</h2>
-      <p>التطبيق مناسب لكل الأعمار ومصمم ليتوافق مع سياسة العائلات في Google Play: مفيش جمع لأي بيانات شخصية من الأطفال، والإعلانات بتُطلب بمعاملة خاصة بالأطفال وبأقصى تصنيف محتوى G وبدون تخصيص.</p>
+      <h2><span class="num">8</span> الفئة العمرية</h2>
+      <p>التطبيق موجّه لمستخدمين 13 سنة فأكتر، ومش موجّه لأطفال أقل من 13 سنة. ورغم كده، كإجراء احتياطي، الإعلانات بتُطلب بمعاملة خاصة بالأطفال وبأقصى تصنيف محتوى G وبدون تخصيص.</p>
     </section>
 
     <section class="card">
       <h2><span class="num">9</span> الأمان</h2>
-      <p>إحنا مش بنخزّن أي بيانات على سيرفراتنا. البيانات المحلية محمية بتوقيع رقمي مفتاحه في Android Keystore، وأي تعديل يدوي على الملف بيلغي صلاحيته.</p>
+      <p>إحنا مش بنخزّن أي بيانات على سيرفراتنا. البيانات المحلية محمية بتوقيع رقمي مفتاحه في Android Keystore، وأي تعديل يدوي على الملف بيلغي صلاحيته. البيانات اللي بتتبعت لـ Google بتتشفّر أثناء النقل.</p>
     </section>
 
     <section class="card">
       <h2><span class="num">10</span> حقوقك</h2>
-      <p>مفيش حساب عندنا عشان تحذفه. عشان تمسح البيانات المحلية: احذف التطبيق أو امسح بياناته من إعدادات أندرويد. ولأي سؤال عن بياناتك، راسلنا.</p>
+      <p>مفيش حساب عندنا عشان تحذفه. عشان تمسح البيانات المحلية: احذف التطبيق أو امسح بياناته من إعدادات أندرويد. ولأي سؤال أو طلب بخصوص بياناتك، راسلنا.</p>
     </section>
 
     <section class="card">
@@ -302,28 +302,30 @@
       <h2>In short</h2>
       <ul>
         <li>No sign-in and no account. The app never asks for your name, email or phone number.</li>
-        <li>Coins and streak are saved on your phone only, and are never sent anywhere.</li>
-        <li>Ads come from Google AdMob and are requested with child-directed treatment, without personalized ads. While ads are switched off, the app makes no ad request at all.</li>
-        <li>No data is sold or rented to anyone.</li>
+        <li>Coins, streak and language are saved on your phone only, and are never sent anywhere.</li>
+        <li>Whenever you open the app with internet, it asks Google Firebase for one setting: whether ads and coins are on. This happens even while ads are off. It creates an installation ID and sends basic technical information (Section 5).</li>
+        <li>When ads are switched on, Google AdMob collects and shares technical data to serve ads, prevent fraud and for analytics (Section 4). Ads are requested with child-directed treatment and without personalization.</li>
+        <li>No data is sold or rented. Technical data is shared with Google (AdMob and Firebase) and ad partners as described below, and with no one else.</li>
+        <li>The app is intended for users aged 13 and over.</li>
       </ul>
     </div>
 
     <section class="card">
       <h2><span class="num">1</span> About the app</h2>
       <p>Tahadi (تحدي) is an Android game with three games for two players on the same phone: Hippos, Hands, and Hockey. It is developed by <a href="https://walidatef.github.io/4c-apps/" target="_blank" rel="noopener">4C APPS</a>, and its package name on Google Play is <span dir="ltr">com.cccc.tahadi</span>.</p>
-      <p>Play itself needs no internet: the game works offline. The internet is used only for ads (when they are switched on) and for fetching the app's settings.</p>
+      <p>Play itself works offline. The internet is used for only two things: reading the app's settings from Firebase (each time you open the app), and ads (when they are switched on).</p>
     </section>
 
     <section class="card">
       <h2><span class="num">2</span> What we do not collect</h2>
-      <p>The app does not ask for and does not collect:</p>
+      <p>We do not ask for and do not collect ourselves:</p>
       <ul class="plain">
         <li>Your name, email address or phone number.</li>
         <li>Contacts, messages, photos or files.</li>
         <li>Precise location, camera or microphone.</li>
         <li>Any personal data that identifies you.</li>
       </ul>
-      <p>There is no sign-in and no user account, and no data is sold or rented to anyone.</p>
+      <p>There is no sign-in and no user account, and we store no data on our servers. Technical data that Google's libraries collect automatically is described in Sections 4 and 5.</p>
     </section>
 
     <section class="card">
@@ -338,60 +340,58 @@
 
     <section class="card">
       <h2><span class="num">4</span> Ads (Google AdMob)</h2>
-      <p>Ads appear only while the ads and coins feature is switched on in the app: a banner on the main screen, and an optional rewarded video that you choose to watch for coins. While it is switched off, the app sends no ad request.</p>
-      <p>The app is made for all ages, children included, so:</p>
+      <p>Ads appear only while the ads and coins feature is switched on: a banner on the main screen, and an optional rewarded video that you choose to watch for coins. We control this feature through a Firebase setting, and it is off by default. While it is off, the app requests no ads and does not start the ads library.</p>
+      <p>When it is switched on, ads are handled like this:</p>
       <ul class="plain">
         <li>Ads are requested with child-directed treatment (AgeRestrictedTreatment.CHILD) and a maximum content rating of G.</li>
         <li>There are no personalized ads.</li>
-        <li>The <span dir="ltr">AD_ID</span> permission is removed from the app, so the app cannot access or use your device's advertising ID.</li>
       </ul>
-      <p>Even so, the Google Mobile Ads SDK collects and shares some data automatically in order to serve ads and prevent fraud:</p>
+      <p>The Google Mobile Ads SDK collects and shares some data automatically, for advertising, analytics and fraud prevention:</p>
       <ul class="plain">
         <li>IP address, which may be used to estimate the device's general location.</li>
         <li>Your interactions with the app, such as app launches, taps and video views.</li>
         <li>Diagnostic information about app performance, such as crash logs and launch time.</li>
         <li>Device and app identifiers, such as the app set ID.</li>
       </ul>
-      <p>This data is encrypted in transit (TLS). Google's handling of it is described in
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>,
-        and how partner data is used is explained in
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses partner data</a>.
-      </p>
+      <p>This data is shared with Google and with ad partners under Google's policies, and is encrypted in transit (TLS). Google's handling of it is described in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>, and how partner data is used is explained in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses partner data</a>.</p>
     </section>
 
     <section class="card">
       <h2><span class="num">5</span> Firebase Remote Config</h2>
       <p>The app reads one setting from Firebase: whether the ads and coins feature is on or off.</p>
       <ul class="plain">
-        <li>To deliver that setting, Firebase creates a Firebase installation ID and receives basic technical information such as the app version, device type, operating system, language and time zone.</li>
-        <li>The app does not use Firebase Analytics or any analytics tool, and does not record what you play or how often.</li>
+        <li>This happens each time you open the app with internet, even while ads are off (the request repeats at most once an hour).</li>
+        <li>To deliver that setting, Firebase creates a Firebase installation ID specific to the app installed on your device, and receives basic technical information: country code, language and time zone, Android version, the Firebase app ID and package name, the Firebase library version, and basic device details (model and manufacturer).</li>
+        <li>Purpose: choosing the right setting value and operating and improving Firebase services.</li>
+        <li>The app does not use Firebase Analytics or any analytics or crash-reporting tool, and does not record what you play or how often.</li>
         <li>Firebase keeps the installation ID until deletion is requested, after which the data is removed within 180 days.</li>
       </ul>
     </section>
 
     <section class="card">
       <h2><span class="num">6</span> Third parties</h2>
-      <p>The only outside party that handles technical data is Google (AdMob and Firebase). There is no other third party, and no data is sold or shared with anyone.</p>
+      <p>The outside party that handles technical data from the app is Google (Firebase always, and AdMob and its ad partners when ads are switched on). No data is sold or rented, and none is shared with anyone other than as described in Sections 4 and 5.</p>
     </section>
 
     <section class="card">
       <h2><span class="num">7</span> Sharing and links</h2>
-      <p>The share button opens Android's share sheet; the app itself sends nothing. The "Contact us" button opens Telegram (in the Telegram app if installed, otherwise in your browser), and the "Privacy policy" button opens a page in your browser.</p>
+      <p>The share button opens Android's share sheet; the app itself sends nothing. The "Contact us" button opens Telegram (in the Telegram app if installed, otherwise in your browser), and any message you send there is subject to Telegram's privacy policy. The "Privacy policy" button opens a page in your browser.</p>
+      <p>The rate button opens the game's page on Google Play.</p>
     </section>
 
     <section class="card">
-      <h2><span class="num">8</span> Children</h2>
-      <p>The app is suitable for all ages and designed to follow Google Play's Families policy: no personal data is collected from children, and ads are requested with child-directed treatment, a maximum G content rating, and no personalization.</p>
+      <h2><span class="num">8</span> Age group</h2>
+      <p>The app is intended for users aged 13 and over, and is not directed to children under 13. As a precaution, ads are still requested with child-directed treatment, a maximum G content rating and no personalization.</p>
     </section>
 
     <section class="card">
       <h2><span class="num">9</span> Security</h2>
-      <p>We store no data on our servers. Local data is protected by a digital signature whose key is held in the Android Keystore, and editing the saved file by hand invalidates it.</p>
+      <p>We store no data on our servers. Local data is protected by a digital signature whose key is held in the Android Keystore, and editing the saved file by hand invalidates it. Data sent to Google is encrypted in transit.</p>
     </section>
 
     <section class="card">
       <h2><span class="num">10</span> Your choices</h2>
-      <p>There is no account with us to delete. To remove local data, uninstall the app or clear its data in Android settings. For any question about your data, email us.</p>
+      <p>There is no account with us to delete. To remove local data, uninstall the app or clear its data in Android settings. For any question or request about your data, email us.</p>
     </section>
 
     <section class="card">
